@@ -1,3 +1,5 @@
+Original GLEP: https://wiki.gentoo.org/wiki/GLEP:15
+
 - GitHub repo under @gentoo org
 - wikipage/GH pages
 
