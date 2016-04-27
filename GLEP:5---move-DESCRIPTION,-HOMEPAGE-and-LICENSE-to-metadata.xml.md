@@ -1,0 +1,1 @@
+Original GLEP: https://wiki.gentoo.org/wiki/GLEP:5
